@@ -1,0 +1,85 @@
+body{
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1{
+    color: orange;
+}
+input{
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+}
+input: focus{
+    outline: none;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+h1{ 
+    color:orange;
+    margin-top: 30px;
+}
+h2, h3{
+    margin-top: 40px;
+}
+.container{ 
+    width; 80%;
+    margin: auto;
+}
+button{
+    background: orange;
+    color: black;
+    border: ;
+    cursor: pointer;
+}
+
+nav {
+    background: #111;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+nav a:hover{
+    color: orange;
+ }
+h1{
+    color: orange;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card{
+    background: @222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px: 250px
+}
+button{
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    transform: scale(1.05);
+}
+@media(max-width:768px){
+     .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        width: 90%;
+    }
+}

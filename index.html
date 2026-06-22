@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>NEVER STOP THE VIBES</title>
+    </head>
+
+    <style>
+        body{
+            background: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        h1{
+            color: orange;
+        }
+        input{
+            padding: 10px;
+            width: 250px;
+            border-radius: 5px;
+            border: none;
+        }
+        input: focus{
+            outline: none;
+        }
+        ul{
+            list-style-type: none;
+            padding: 0;
+        }
+        h1{ 
+            color:orange;
+            margin-top: 30px;
+        }
+        h2, h3{
+            margin-top: 40px;
+        }
+        .container{ 
+            width: 80%;
+            margin: auto;
+        }
+        button{
+            background: orange;
+            color: black;
+            border: none;
+            padding: 15px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        nav {
+            background: #111;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        nav a:hover{
+            color: orange;
+        }
+        h1{
+            color: orange;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card{
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+        }
+        button:hover{
+            transform: scale(1.05);
+            background: white;
+        }
+        @media(max-width:768px){
+            .container{
+                flex-direction: column;
+                align-items: center;
+            }
+            .card{
+                width: 90%;
+            }
+        }
+        footer{
+            margin-top: 50px;
+            padding: 20px;
+            background: #111;
+        }
+    </style>
+
+    <body>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Event</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <h1>NST VIBES</h1>
+        <P>Never Stop The Vibes</P>
+
+        <div class="container">
+        
+            <div class="card">
+                <h2>About</h2>
+                <p>Upcoming Dj and Computer Science Student</p>
+            </div>
+
+            <div class="card">
+                <h2>Genres</h2>
+                <ul>
+                    <li>Amapiano</li>
+                    <li>Dancehall</li>
+                    <li>Trap</li>
+                    <li>Afrobeats</li>
+                    <li>Riddims</li>
+                    <li>Mashups</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Events</h2>
+                <ul>
+                    <li>NST Nganya Experience</li>
+                    <li>Campus Dj Events</li>
+                    <li>January Mix Release</li>
+                </ul>
+            </div>
+        </div>
+        <button>Listen To my mixes</button>
+        <Button>Book Me</Button>
+        <button>Contact Me</button>
+        
+        <script src"script.js"></script>
+        <h2 id="status">Welcome</h2>
+
+        <button onclick="ChangeText()">
+            Click Me
+        </button>
+
+        <a href="http://instagram.com/nst_vibes">
+            <button>Instagram</button>
+        </a>
+            
+        <a href="http://youtube.com/nstvibes">
+            <button>Youtube</button>
+        </a>
+        
+        <a href="http://tiktok.com/_nstvibes">
+            <button>Tiktok</button>
+        </a>
+
+        <h2>book DJ NST</h2>
+        <input type="text" id="name" placeholder="Your name">
+        <br></br>
+        <input type="text" id="email" placeholder="Your email">
+        <br><br>
+        <button on click="submitform()">
+            Send Request
+        </button>
+        <p id="message"></p>
+        <footer>
+            <p>@2026   nst vibes  |  never stop the vibes</p>
+        </footer>
+
+    </body>
+</html>
